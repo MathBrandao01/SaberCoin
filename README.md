@@ -3,7 +3,7 @@
 Token ERC-20 de pontos para alunos. O dono do contrato dá SBR aos alunos que participam das aulas, e os alunos queimam SBR ao trocar por prêmios.
 
 Prova Prática 2: Blockchain, Smart Contracts e Web3
-Autor: Matheus Brandão
+Autor: Matheus Brandão Rêgo e Juan Carlos Silva Marques
 
 - Rede: Ethereum Sepolia
 - Contrato: 0xb78CC36Ba2885CF78794E18fbC7B974f983A764F
